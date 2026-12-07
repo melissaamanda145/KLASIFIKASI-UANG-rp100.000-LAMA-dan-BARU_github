@@ -1,0 +1,30 @@
+PS G:\pengenalan pola projek> .\venv\Scripts\python pemodelan_knn.py
+[1] Data: 100 gambar (Latih=80, Uji=20)
+
+[2] Baseline 124 Fitur | K=1 (CV=98.75%) | Akurasi Uji=95.00%
+              precision    recall  f1-score   support
+
+        baru     0.9091    1.0000    0.9524        10
+        lama     1.0000    0.9000    0.9474        10
+
+    accuracy                         0.9500        20
+   macro avg     0.9545    0.9500    0.9499        20
+weighted avg     0.9545    0.9500    0.9499        20
+
+[3] SelectKBest 10 Fitur | K=1 (CV=100.00%) | Akurasi Uji=100.00%
+     1. S_std                    [Warna HSV  ] F-Score=663.61
+     2. S_mean                   [Warna HSV  ] F-Score=324.32
+     3. LBP_kat7                 [Tekstur LBP] F-Score= 87.51
+     4. LBP_kat8                 [Tekstur LBP] F-Score= 61.89
+     5. HOG_blok2_sel1_arah4     [Bentuk HOG ] F-Score= 61.41
+     6. HOG_blok1_sel2_arah3     [Bentuk HOG ] F-Score= 57.95
+     7. LBP_kat9_tidak_seragam   [Tekstur LBP] F-Score= 52.09
+     8. HOG_blok2_sel4_arah4     [Bentuk HOG ] F-Score= 50.97
+     9. HOG_blok2_sel4_arah3     [Bentuk HOG ] F-Score= 39.41
+    10. H_std                    [Warna HSV  ] F-Score= 38.27
+
+[4] Model disimpan di 'model/' & grafik di 'presentasi_dan_modul/'
+
+[5] Uji Prediksi Langsung:
+  belakang_lama (1).jpeg    -> LAMA | Keyakinan: {'baru': '0.0%', 'lama': '100.0%'}
+  belakang_baru (1).jpeg    -> BARU | Keyakinan: {'baru': '100.0%', 'lama': '0.0%'}

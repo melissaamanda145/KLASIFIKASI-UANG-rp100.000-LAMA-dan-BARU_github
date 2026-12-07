@@ -1,0 +1,4 @@
+
+G:\pengenalan pola projek>.\venv\Scripts\python ekstraksi_fitur.py
+Tersimpan: fitur.csv dan fitur.xlsx
+Selesai: 100 gambar, 124 fitur
